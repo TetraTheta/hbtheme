@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.1",
-    "@fullhuman/postcss-purgecss": "^8.0.0",
+    "@fullhuman/postcss-purgecss": "^9.1.0",
     "@mdi/svg": "^7.4.47",
     "@popperjs/core": "^2.11.8",
     "autoprefixer": "^10.6.2",
@@ -16,10 +16,10 @@
     "bootstrap-icons": "^1.13.2",
     "fuse.js": "^7.5.0",
     "highlight.js": "^11.12.0",
-    "lucide-static": "^1.67.0",
+    "lucide-static": "^1.70.0",
     "postcss-cli": "^12.0.0",
     "rtlcss": "^4.3.0",
-    "simple-icons": "^16.36.0"
+    "simple-icons": "^16.37.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -29,7 +29,7 @@
     "prettier": "^3.9.10",
     "typescript-eslint": "^8.72.1"
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.21.0",
   "engines": {
     "npm": "Use pnpm instead of npm."
   }
