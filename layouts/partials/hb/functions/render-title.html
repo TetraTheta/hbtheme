@@ -3,7 +3,7 @@
   {{- $title = .RenderString $title -}}
 {{- end -}}
 {{- if .Plain -}}
-  {{- $title | plainify | htmlUnescape -}}
+  {{- return ($title | plainify | htmlUnescape) -}}
 {{- else -}}
-  {{- $title -}}
+  {{- return $title -}}
 {{- end -}}
