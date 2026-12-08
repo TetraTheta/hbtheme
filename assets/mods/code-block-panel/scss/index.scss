@@ -1,3 +1,6 @@
+@use 'hugo:vars' as *;
+
+/*! purgecss start ignore */
 .highlight {
   position: relative;
 
@@ -79,3 +82,14 @@
     vertical-align: -0.125rem;
   }
 }
+
+.highlight {
+  pre {
+    scrollbar-width: thin;
+
+    &:hover {
+      scrollbar-color: var(--#{$prefix}primary) transparent;
+    }
+  }
+}
+/*! purgecss end ignore */

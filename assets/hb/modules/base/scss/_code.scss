@@ -1,3 +1,5 @@
+@use 'hugo:vars' as *;
+
 code {
   background: var(--#{$prefix}secondary-bg);
   color: var(--#{$prefix}secondary-color);

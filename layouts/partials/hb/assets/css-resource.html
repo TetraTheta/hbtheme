@@ -16,12 +16,13 @@
   {{- $suffix := cond $rtl ".rtl" "" }}
   {{/* SCSS options. */}}
   {{- $sassSilenceDeprecations := slice "import" "color-functions" "global-builtin" "if-function" }}
+  {{/* Keep while the HB bundle uses legacy imports for shared variables; remove after module conversion. */}}
   {{- $options := dict
     "transpiler" (default "dartsass" $params.hb.sass_transpiler)
     "silenceDeprecations" (
       cond
       $debug
-      slice
+      (slice "import")
       $sassSilenceDeprecations
     )
     "silenceDependencyDeprecations" true

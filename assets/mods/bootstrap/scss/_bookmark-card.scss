@@ -1,5 +1,7 @@
+@use '../../../hb/scss/bootstrap-legacy' as bootstrap;
+
 .bookmark-card-img {
-  @include media-breakpoint-up(lg) {
+  @include bootstrap.media-breakpoint-up(lg) {
     width: 180px !important;
   }
 }

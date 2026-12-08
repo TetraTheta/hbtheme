@@ -1,3 +1,4 @@
+/*! purgecss start ignore */
 @import 'highlight.js/styles/github-dark-dimmed';
 
 $highlight-bg: var(--hb-secondary-bg);
@@ -53,3 +54,4 @@ div.highlight pre,
   user-select: none;
   white-space: pre;
 }
+/*! purgecss end ignore */

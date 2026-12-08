@@ -1,8 +1,8 @@
-@import 'reboot';
-@import 'dropdown';
-@import 'modal';
-@import 'form';
-@import 'result';
-@import 'search';
-@import 'shortcut';
-@import 'stat';
+@use 'reboot' as *;
+@use 'dropdown' as *;
+@use 'modal' as *;
+@use 'form' as *;
+@use 'result' as *;
+@use 'search' as *;
+@use 'shortcut' as *;
+@use 'stat' as *;

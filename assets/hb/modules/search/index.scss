@@ -1,5 +1,5 @@
-@import 'hugo:vars';
-@import '../../../search/scss/index';
+@use 'hugo:vars' as *;
+@use '../../../search/scss/index' as *;
 
 :root {
   --search-primary: var(--#{$prefix}primary);
